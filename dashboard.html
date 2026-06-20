@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dronex | Dashboard</title>
+    <link rel="stylesheet" href="dronx.css" class="css">
+</head>
+<body>
+   <header>
+    <div class="name">
+      <!--img src="" alt="DroneX Logo"-->
+      <h2>Drone-X</h2>
+    </div>
+
+        <div class="menu-toggle" id="menuToggle">
+    ☰
+        </div>
+    <nav id="navMenu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="missions.html">Missions</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+      <a href="dashboard.html" class="btn">Get Started</a> 
+    </div>
+    </nav>
+
+
+  </header>
+   <div class="dashboard-layout">
+  
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <h2>DroneX</h2>
+
+        <nav id="navMenu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="missions.html">Missions</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      
+    </nav>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="dashboard">
+
+        <!-- Top Bar -->
+        <div class="topbar">
+
+            <h1>Mission Control Center</h1>
+
+            <div class="nav-actions">
+      <button id="theme-toggle">🌙</button> 
+    </div>
+
+          </div>
+
+        <!-- Stats -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <h3>Total Drones</h3>
+                <p id="droneCount">25</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Active Missions</h3>
+                <p id="missionCount">7</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Average Battery</h3>
+                <p>89%</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Coverage Area</h3>
+                <p>120km²</p>
+            </div>
+
+        </section>
+
+        <!-- Fleet -->
+        <section class="fleet-overview">
+
+            <h2>Fleet Overview</h2>
+
+            <div class="fleet-grid">
+
+                <div class="drone-card">
+                    <h3>Drone Alpha</h3>
+                    <p>Status: Active</p>
+                    <p>Battery: 92%</p>
+                </div>
+
+                <div class="drone-card">
+                    <h3>Drone Beta</h3>
+                    <p>Status: Charging</p>
+                    <p>Battery: 46%</p>
+                </div>
+
+                <div class="drone-card">
+                    <h3>Drone Gamma</h3>
+                    <p>Status: Active</p>
+                    <p>Battery: 84%</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Missions -->
+        <section class="missions">
+
+            <h2>Active Missions</h2>
+
+            <div class="mission-card">
+
+                <h3>Forest Surveillance</h3>
+
+                <p>Progress: 70%</p>
+
+                <div class="progress-bar">
+                    <div class="progress"></div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Activity Feed -->
+        <section class="activity">
+
+            <h2>Recent Activity</h2>
+
+            <ul>
+
+                <li>Drone Alpha launched.</li>
+
+                <li>Mission Delta completed.</li>
+
+                <li>Battery recharge started.</li>
+
+                <li>New drone added to fleet.</li>
+
+            </ul>
+
+        </section>
+
+    </main>
+
+    </div>
+  
+    <script src="dronx.js"></script>
+</body>
+</html>
